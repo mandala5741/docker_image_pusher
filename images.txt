@@ -1,6 +1,6 @@
 #指定AMD架构镜像区域
-#apache/doris:be-latest
-#apache/doris:fe-latest
+apache/doris:be-latest
+apache/doris:fe-latest
 #ghcr.io/ggml-org/llama.cpp:server
 #localai/localai:latest-cpu
 eclipse-temurin:17-jdk
@@ -25,7 +25,7 @@ eclipse-temurin:21-jdk
 #mostafawahied/portracker:latest
 #gogs/gogs:latest
 #databasus/databasus:latest
-postgres:16.16
+#postgres:16.16
 redis:latest
 nginx:latest
 #postgres:latest
@@ -138,7 +138,7 @@ gitea/gitea:latest
 # --platform=linux/arm64 zlmediakit/zlmediakit:master
 #--platform=linux/arm64 nacos/nacos-server:latest
 #--platform=linux/arm64 postgres:18.7
---platform=linux/arm64 postgres:16.16
+#--platform=linux/arm64 postgres:16.16
 --platform=linux/arm64 redis:latest
 --platform=linux/arm64 nginx:latest
 #--platform=linux/arm64 postgres:latest
