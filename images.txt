@@ -60,8 +60,8 @@ openresty/openresty
 #zabbix/zabbix-server-mysql
 #zabbix/zabbix-web-nginx-mysql
 #zabbix/zabbix-agent
-oceanbase/oceanbase-ce:latest
-gitea/gitea:latest
+#oceanbase/oceanbase-ce:latest
+#gitea/gitea:latest
 #kestra/kestra:latest
 #emqx/emqx:latest
 #mcr.microsoft.com/mssql/server:2022-latest
@@ -109,6 +109,8 @@ gitea/gitea:latest
 #--platform=linux/arm64 databasus/databasus:latest
 #--platform=linux/arm64 lzj960515/nacos:1.4.2
 #--platform=linux/arm64 nacos/nacos-server:1.4.2
+--platform=linux/arm64 apache/doris:be-latest
+--platform=linux/arm64 apache/doris:fe-latest
 --platform=linux/arm64 eclipse-temurin:17-jdk
 --platform=linux/arm64 eclipse-temurin:21-jdk
 #--platform=linux/arm64 apache/hive:4.2.1
