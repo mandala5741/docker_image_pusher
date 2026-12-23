@@ -3,9 +3,12 @@
 #apache/doris:fe-latest
 #ghcr.io/ggml-org/llama.cpp:server
 #localai/localai:latest-cpu
-eclipse-temurin:17-jdk
-eclipse-temurin:21-jdk
-eclipse-temurin:25-jdk
+#eclipse-temurin:17-jdk
+#eclipse-temurin:21-jdk
+#eclipse-temurin:25-jdk
+calico/node:v3.27.3
+calico/kube-controllers:v3.27.3
+calico/cni:v3.27.3
 #apache/hive:4.2.1
 #docker.io/library/python:3.9-slim
 #ghcr.io/zaproxy/zaproxy:stable
@@ -112,9 +115,12 @@ openresty/openresty
 #--platform=linux/arm64 nacos/nacos-server:1.4.2
 #--platform=linux/arm64 apache/doris:be-latest
 #--platform=linux/arm64 apache/doris:fe-latest
---platform=linux/arm64 eclipse-temurin:17-jdk
---platform=linux/arm64 eclipse-temurin:21-jdk
---platform=linux/arm64 eclipse-temurin:25-jdk
+--platform=linux/arm64 calico/node:v3.27.3
+--platform=linux/arm64 calico/kube-controllers:v3.27.3
+--platform=linux/arm64 calico/cni:v3.27.3
+#--platform=linux/arm64 eclipse-temurin:17-jdk
+#--platform=linux/arm64 eclipse-temurin:21-jdk
+#--platform=linux/arm64 eclipse-temurin:25-jdk
 #--platform=linux/arm64 apache/hive:4.2.1
 #--platform=linux/arm64 ghcr.io/graalvm/jdk-community:25.0.1
 #--platform=linux/arm64 n8nio/n8n:latest
@@ -143,9 +149,9 @@ openresty/openresty
 #--platform=linux/arm64 nacos/nacos-server:latest
 #--platform=linux/arm64 postgres:18.7
 #--platform=linux/arm64 postgres:16.16
---platform=linux/arm64 redis:latest
---platform=linux/arm64 nginx:latest
---platform=linux/arm64 postgres:latest
+#--platform=linux/arm64 redis:latest
+#--platform=linux/arm64 nginx:latest
+#--platform=linux/arm64 postgres:latest
 #--platform=linux/arm64 openresty/openresty
 #--platform=linux/arm64 rustfs/rustfs:latest
 #--platform=linux/arm64 camunda/camunda-bpm-platform:latest
