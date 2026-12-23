@@ -6,7 +6,7 @@
 #eclipse-temurin:17-jdk
 #eclipse-temurin:21-jdk
 #eclipse-temurin:25-jdk
-eipwork/kuboard:v3
+#eipwork/kuboard:v3
 #calico/node:v3.27.3
 #calico/kube-controllers:v3.27.3
 #calico/cni:v3.27.3
@@ -116,7 +116,8 @@ openresty/openresty
 #--platform=linux/arm64 nacos/nacos-server:1.4.2
 #--platform=linux/arm64 apache/doris:be-latest
 #--platform=linux/arm64 apache/doris:fe-latest
---platform=linux/arm64 eipwork/kuboard:v3
+--platform=linux/arm64 registry.k8s.io/sig-storage/nfs-subdir-external-provisioner:v4.0.2
+#--platform=linux/arm64 eipwork/kuboard:v3
 #--platform=linux/arm64 calico/node:v3.27.3
 #--platform=linux/arm64 calico/kube-controllers:v3.27.3
 #--platform=linux/arm64 calico/cni:v3.27.3
