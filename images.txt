@@ -34,7 +34,7 @@
 #redis:latest
 #nginx:latest
 #postgres:latest
-openresty/openresty
+#openresty/openresty
 #rustfs/rustfs:latest
 #plexinc/pms-docker:latest
 #mongo:latest
@@ -65,7 +65,7 @@ openresty/openresty
 #zabbix/zabbix-server-mysql
 #zabbix/zabbix-web-nginx-mysql
 #zabbix/zabbix-agent
-#oceanbase/oceanbase-ce:latest
+oceanbase/oceanbase-ce:latest
 #gitea/gitea:latest
 #kestra/kestra:latest
 #emqx/emqx:latest
@@ -116,7 +116,7 @@ openresty/openresty
 #--platform=linux/arm64 nacos/nacos-server:1.4.2
 #--platform=linux/arm64 apache/doris:be-latest
 #--platform=linux/arm64 apache/doris:fe-latest
---platform=linux/arm64 registry.k8s.io/sig-storage/nfs-subdir-external-provisioner:v4.0.2
+#--platform=linux/arm64 registry.k8s.io/sig-storage/nfs-subdir-external-provisioner:v4.0.2
 #--platform=linux/arm64 eipwork/kuboard:v3
 #--platform=linux/arm64 calico/node:v3.27.3
 #--platform=linux/arm64 calico/kube-controllers:v3.27.3
@@ -175,7 +175,7 @@ openresty/openresty
 #--platform=linux/arm64 docker.dragonflydb.io/dragonflydb/dragonfly
 #--platform=linux/arm64 ghcr.io/katelya77/katelyatv:latest
 #--platform=linux/arm64 gitea/gitea:latest
-#--platform=linux/arm64 oceanbase/oceanbase-ce:latest
+--platform=linux/arm64 oceanbase/oceanbase-ce:latest
 #--platform=linux/arm64 elasticsearch:8.17.4
 #--platform=linux/arm64 mariadb
 #--platform=linux/arm64 onlyoffice/documentserver:latest
