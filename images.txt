@@ -30,8 +30,8 @@ calico/cni:v3.27.3
 #gogs/gogs:latest
 #databasus/databasus:latest
 #postgres:16.16
-redis:latest
-nginx:latest
+#redis:latest
+#nginx:latest
 #postgres:latest
 openresty/openresty
 #rustfs/rustfs:latest
