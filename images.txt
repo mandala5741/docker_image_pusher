@@ -6,9 +6,10 @@
 #eclipse-temurin:17-jdk
 #eclipse-temurin:21-jdk
 #eclipse-temurin:25-jdk
-calico/node:v3.27.3
-calico/kube-controllers:v3.27.3
-calico/cni:v3.27.3
+eipwork/kuboard:v3
+#calico/node:v3.27.3
+#calico/kube-controllers:v3.27.3
+#calico/cni:v3.27.3
 #apache/hive:4.2.1
 #docker.io/library/python:3.9-slim
 #ghcr.io/zaproxy/zaproxy:stable
@@ -115,9 +116,10 @@ openresty/openresty
 #--platform=linux/arm64 nacos/nacos-server:1.4.2
 #--platform=linux/arm64 apache/doris:be-latest
 #--platform=linux/arm64 apache/doris:fe-latest
---platform=linux/arm64 calico/node:v3.27.3
---platform=linux/arm64 calico/kube-controllers:v3.27.3
---platform=linux/arm64 calico/cni:v3.27.3
+--platform=linux/arm64 eipwork/kuboard:v3
+#--platform=linux/arm64 calico/node:v3.27.3
+#--platform=linux/arm64 calico/kube-controllers:v3.27.3
+#--platform=linux/arm64 calico/cni:v3.27.3
 #--platform=linux/arm64 eclipse-temurin:17-jdk
 #--platform=linux/arm64 eclipse-temurin:21-jdk
 #--platform=linux/arm64 eclipse-temurin:25-jdk
